@@ -8,4 +8,4 @@ In plain language this extension will access the current URL of webpages you are
 
 The Extension will save the server you enter once you hit the save button and this is saved within the extension storage for your browser. It is saved in the synced storage of the browser, meaning it may be sent, by your browser to other browsers you are signed in with if sync settings are enabled in your browser. But this is handled entirely by your browser of choice.
 
-I do not have any access to any data what-so-ever.
+**I do not have any access to any data what-so-ever.**
